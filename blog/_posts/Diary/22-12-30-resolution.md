@@ -1,9 +1,12 @@
-layout	title	categories	tags
-post
-2022 总结 + 展望
-Diary
-2022
-2023
+---
+layout: post
+title: 2022 总结 + 展望
+categories:
+- Diary
+tags:
+- 2022
+- 2023
+---
 年度书籍
 
 《数据分析之图算法：基于Spark和Neo4j》

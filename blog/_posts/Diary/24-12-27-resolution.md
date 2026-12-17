@@ -1,8 +1,11 @@
-layout	title	categories	tags
-post
-2024 Resolution
-Diary
-2025
+---
+layout: post
+title: 2024 Resolution
+categories:
+- Diary
+tags:
+- 2025
+---
 
 年度书籍
 
